@@ -1,0 +1,58 @@
+{
+  "name": "nodejs-complete-guide",
+  "version": "1.0.0",
+  "description": "Complete Node.js Architecture & Best Practices Guide with TypeScript",
+  "author": "Arosha RJ",
+  "license": "MIT",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "ts-node-dev --respawn --transpile-only src/index.ts",
+    "start": "node dist/index.js",
+    "test": "jest",
+    "lint": "eslint src/**/*.ts",
+    "format": "prettier --write \"src/**/*.ts\"",
+    "example:event-loop": "ts-node src/examples/01-event-loop.ts",
+    "example:clustering": "ts-node src/examples/03-clustering.ts",
+    "example:async": "ts-node src/examples/04-async-patterns.ts",
+    "example:memory": "ts-node src/examples/05-memory-management.ts",
+    "example:patterns": "ts-node src/examples/06-design-patterns.ts",
+    "example:complete": "ts-node src/examples/07-complete-example.ts",
+    "example:child-process": "ts-node src/examples/08-child-processes.ts",
+    "example:events": "ts-node src/examples/09-event-emitters.ts",
+    "example:timers": "ts-node src/examples/10-timers.ts",
+    "example:buffers": "ts-node src/examples/11-buffers.ts",
+    "example:modules": "ts-node src/examples/12-modules.ts",
+    "example:fs": "ts-node src/examples/13-file-system.ts",
+    "worker": "ts-node src/workers/cpu-intensive-worker.ts",
+    "streams": "ts-node src/streams/stream-examples.ts"
+  },
+  "keywords": [
+    "nodejs",
+    "typescript",
+    "architecture",
+    "best-practices",
+    "worker-threads",
+    "event-loop",
+    "streams",
+    "clustering"
+  ],
+  "dependencies": {
+    "express": "^4.18.2",
+    "dotenv": "^16.3.1",
+    "winston": "^3.11.0",
+    "joi": "^17.11.0"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/node": "^20.10.0",
+    "@typescript-eslint/eslint-plugin": "^6.13.0",
+    "@typescript-eslint/parser": "^6.13.0",
+    "eslint": "^8.54.0",
+    "prettier": "^3.1.0",
+    "ts-node-dev": "^2.0.0",
+    "typescript": "^5.3.2",
+    "jest": "^29.7.0",
+    "@types/jest": "^29.5.8"
+  }
+}
